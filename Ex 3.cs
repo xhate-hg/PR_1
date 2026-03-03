@@ -4,7 +4,7 @@ using System.Linq;
 
 namespace LinqTask
 {
-    class Program
+    internal class Program
     {
         static void Main(string[] args)
         {
@@ -20,7 +20,7 @@ namespace LinqTask
                 .Where(x => x % 2 != 0)
                 .Sum();
 
-            Console.WriteLine($"Кількість додатних елементів: {positiveCount}");
+//Console.WriteLine($"Кількість додатних елементів: {positiveCount}");
             Console.WriteLine($"Сума непарних елементів: {oddSum}");
         }
     }
